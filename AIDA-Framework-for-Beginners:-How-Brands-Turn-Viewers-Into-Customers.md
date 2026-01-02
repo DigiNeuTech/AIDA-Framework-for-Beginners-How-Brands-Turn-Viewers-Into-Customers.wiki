@@ -2,7 +2,7 @@
 
 If you’ve ever wondered how brands grab your attention and convince you to take action- whether that’s buying a product, signing up for a course, or even visiting a website- there’s a simple method behind it. It’s called the AIDA Framework.
 
-AIDA stands for Attention - Interest - Desire - Action, and it’s one of the oldest yet most effective marketing models still used by digital marketers, content creators, and businesses worldwide. Even today, companies (including digital marketing agencies like Digi Neu Tech) use AIDA to plan campaigns, social media content, and ads that actually convert.
+AIDA stands for Attention - Interest - Desire - Action, and it’s one of the oldest yet most effective marketing models still used by digital marketers, content creators, and businesses worldwide. Even today, companies (including digital marketing agencies like [Digi Neu Tech](https://digineutech.com/)) use AIDA to plan campaigns, social media content, and ads that actually convert.
 
 Let’s understand it in the simplest way possible.
 
@@ -50,7 +50,7 @@ A simple and clear CTA (Call to Action) works best:
 
 * “Download the checklist”
 
-If you wish to explore more marketing frameworks, guides, and beginner-friendly digital marketing tutorials, you can check out Digi Neu Tech’s blogs on digital marketing and AIDA Framework for deeper learning.
+If you wish to explore more marketing frameworks, guides, and beginner-friendly digital marketing tutorials, you can check out Digi Neu Tech’s blogs on digital marketing and [AIDA Framework](https://digineutech.com/what-is-aida-framework/) for deeper learning.
 
 ### Why AIDA Still Matters Today
 
